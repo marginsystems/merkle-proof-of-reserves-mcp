@@ -1,0 +1,13 @@
+{
+  "name": "merkle-proof-of-reserves",
+  "version": "1.0.0",
+  "description": "MCP server: build and check Merkle trees and proofs, prove that a Bitcoin transaction is in a block, and see what exchange proofs of reserves show.",
+  "author": {
+    "name": "Margin Systems",
+    "url": "https://themerkle.com"
+  },
+  "homepage": "https://themerkle.com/tools/merkle-proof-of-reserves",
+  "repository": "https://github.com/marginsystems/merkle-proof-of-reserves-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "merkle-tree", "merkle-proof", "proof-of-reserves", "bitcoin", "keccak256", "airdrop"]
+}

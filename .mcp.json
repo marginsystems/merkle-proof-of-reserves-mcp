@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "merkle-proof-of-reserves": {
+      "type": "http",
+      "url": "https://themerkle.com/mcp"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marginsystems/merkle-proof-of-reserves",
+  "title": "Merkle Proofs and Proof of Reserves by The Merkle",
+  "description": "Build and check Merkle proofs, prove a Bitcoin payment, see what exchange proofs of reserves show.",
+  "websiteUrl": "https://themerkle.com/tools/merkle-proof-of-reserves",
+  "icons": [
+    {
+      "src": "https://themerkle.com/themerkle-android-chrome-512x512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/marginsystems/merkle-proof-of-reserves-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://themerkle.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "merkle-proof-of-reserves-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MERKLE_PROOF_OF_RESERVES_MCP_URL",
+          "description": "Another MCP address (default: https://themerkle.com/mcp)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}
